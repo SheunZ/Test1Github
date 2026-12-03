@@ -1,4 +1,4 @@
-# Bureau épuré : masque automatiquement la barre des tâches et retire la corbeille du bureau.
+﻿# Bureau épuré : masque automatiquement la barre des tâches et retire la corbeille du bureau.
 # Usage : clic droit > « Exécuter avec PowerShell »  (ajouter -Restaurer pour revenir en arrière)
 param([switch]$Restaurer)
 
